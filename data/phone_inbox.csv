@@ -1,0 +1,4 @@
+# Dayline Auto-Sync Inbox
+# Append phone usage rows exported from Android/iOS Shortcuts/Tasker here.
+# Format: date,start_time,duration_min,app_name,category(optional),pickup(0/1),note(optional)
+date,start_time,duration_min,app_name,category,pickup,note
