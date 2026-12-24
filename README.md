@@ -73,3 +73,4 @@ date,start_time,duration_min,app_name,category,pickup,note
 ```
 
 `category`, `pickup`, and `note` are optional — Dayline auto-categorizes any app name if `category` is left blank.
+# dayline
