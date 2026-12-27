@@ -74,3 +74,23 @@ date,start_time,duration_min,app_name,category,pickup,note
 
 `category`, `pickup`, and `note` are optional — Dayline auto-categorizes any app name if `category` is left blank.
 # dayline
+
+Benefits to end users.
+
+1. Track screen time
+Understand how much time you spend using your smartphone throughout the day.
+
+2. View activity history
+Review your phone activity and see how your usage changes throughout the day.
+
+3. Understand app categories
+See usage across categories such as Productivity, Social, Communication, Media and Reading.
+
+4. Daily mood and reflection
+Record your mood and write personal reflections about your day.
+
+5. Discover daily insights
+Understand your activity patterns, busiest periods and longest usage sessions.
+
+6. Export and share your journal
+Export your Dayline journal and share your daily activity summary.
